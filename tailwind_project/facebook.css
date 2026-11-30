@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+
+
+@theme {
+  --font-facebook: Helvetica, Arial, sans-serif;
+  --font-segoe: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+}
+
+@layer components{
+  .rs{
+    @apply flex-wrap mx-[3rem] mt-[-5rem] relative
+            after:content-['']
+            after:absolute
+            after:left-[-50px]
+            after:right-[-62px]
+            after:-bottom-[232.5px]
+            after:border-b-2
+            after:border-[#E4E6EB];
+  }
+}
+@layer components {
+  .input {
+    @apply flex flex-col gap-3;
+  }
+
+  .input input {
+    @apply w-[550px] h-[60px] px-5
+           border border-[#D1D5DB]
+           rounded-[18px]
+           text-[16.5px]
+         
+           outline-none
+           font-semibold;
+
+  }
+
+  .input input::placeholder {
+    @apply opacity-100
+           transition-all duration-200;
+  }
+
+  .input input:focus::placeholder {
+  @apply -translate-y-[12px] 
+          text-[14px]
+          font-segoe
+          font-normal;
+}
+  .input input:focus{
+    @apply border-[#36454F];
+  }
+  .input input:hover{
+    @apply border-[#36454F];
+  }
+  
+}
+
+@layer components{
+  
+  
+  .btn2{
+    @apply border-2
+           px-5
+           py-[10px]
+           rounded-[20px]
+         bg-white
+         text-black
+           font-semibold
+           border-none 
+           outline-none;
+  }
+
+  .btn2:hover{
+    @apply bg-gray-100;
+  }
+}
+
+ @layer components{
+
+  .btn1{
+    @apply  border-2
+            px-5
+            py-[10px]
+            rounded-[20px]
+            bg-[#1565D8]
+            text-white font-semibold 
+            outline-none 
+            hover:brightness-92
+            shadow-none
+            focus:outline-none
+            focus:ring-0
+            focus:shadow-none;
+  }
+} 
+
+@layer components {
+  .btn3 {
+  @apply px-5
+         py-[10px]
+         rounded-[20px]
+         bg-white
+         text-[#0064E0]
+         font-semibold
+         border-1
+         border-[#0064E0];
+}
+
+  .btn3:hover {
+    @apply bg-gray-100;
+  }
+}
+
+
